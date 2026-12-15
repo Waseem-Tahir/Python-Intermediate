@@ -1,5 +1,6 @@
 # else_finally
 # else mehod help to define the body of try in another specific place .
+# finally we understand in comming chapters deeply.
 while True:
  try:
     i=int(input("enter an integer : "))
